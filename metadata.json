@@ -1,0 +1,6 @@
+{
+  "name": "岩底深淵 - Rock Bottom Miner",
+  "description": "參考《Rock Bottom》核心機制的復古挖礦網頁遊戲：挖掘地層、採集礦物、熔煉升級裝備與採礦無人機，突破深淵極限直達岩底核心！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
