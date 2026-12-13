@@ -23,7 +23,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
   totalAchievementsCount,
 }) => {
   return (
-    <header className="w-full bg-[#10131e] border-b border-slate-800/80 px-4 sm:px-6 py-3 flex items-center justify-between z-20 select-none">
+    <header className="w-full bg-[#10131e] border-b border-slate-800/80 px-4 sm:px-6 py-3 flex items-center justify-between z-20 select-none flex-wrap gap-y-2">
       {/* Zone 1: Brand Wordmark (Single text element in display font) */}
       <div className="flex items-center gap-2">
         <span className="font-display text-lg sm:text-xl font-extrabold tracking-tight text-amber-400 flex items-center gap-1.5">

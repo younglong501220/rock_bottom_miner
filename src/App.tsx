@@ -437,7 +437,7 @@ export default function App() {
 
       {/* Clean Unboxed Footer */}
       <footer className="w-full py-3 px-6 border-t border-slate-900 bg-[#090b10] text-center text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-2">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 flex-wrap">
           <span className="text-slate-400 font-medium">岩底深淵 · Rock Bottom Web</span>
           <span aria-hidden="true">·</span>
           <span>致敬經典挖掘核心機制</span>
